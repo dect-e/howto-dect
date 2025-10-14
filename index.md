@@ -465,7 +465,8 @@ Go to `System / SIP` and enter the information about your SIP Server. Make sure,
 
 As a prerequisite to the next step you have to know the *IPEI* of the PP you want to register:
 - Some manufacturers print the IPEI on the PP (e.g. inside the battery tray).
-- If you can't find the IPEI, go to `SIP Users / Devices`, set `Subscription` to `Subscription` and apply with `OK`. Now go to `System > Event Log` and try to register your PP by using the PIN 0000. The registration will fail, however after reloading the website, we can now get the IPEI from the event log.
+- On Gigaset phones (and clones e.g. UNIFY) you can identify the IPUI when you enter the menue and press *#06#. The first line shows the IPUI that can be converted to IPEI (e.g. with online converters).
+- If you can't find the IPEI, go to `SIP Users / Devices`, set `Subscription` to `Subscription` and apply with `OK`. Now go to `System > Event Log` and try to register your PP by using the PIN 0000. The registration will fail, however after reloading the website, we can now get the IPEI from the event log. (This may fail on OMM on RFP)
 
 `GMI : AccessRightsFailed(ipei=XXXXX XXXXXXX X, Missing DECT_IE_PORTABLE_ID or no wildcard subscription)`
 
