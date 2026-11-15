@@ -139,8 +139,7 @@ You should, however, pay attention to the generation:
   has to boot via TFTP on each powercycle because it has no internal flash,
   is only supported up to SIP-DECT version 8.0 (removed in 8.1), etc.
   Basically, avoid it.
-- Gen 3 is commonly used by Eventphone — it is new enough to run the latest OMM
-  version, and its USB port is very handy for configuration resets, software
+- Gen 3 can run OMM up to version 9.x directly on the device, and its USB port is very handy for configuration resets, software
   upgrades, and perhaps powering a small router or network switch.
   These should work well for home/enthuasiast deployments like ours.
 - Gen 4 is up-to-date and fancy, but doesn't have a USB port, which makes
