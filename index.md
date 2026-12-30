@@ -573,3 +573,7 @@ example.
 
   - 3,3V Serial Console 
   - 115200 baud
+
+## How to POC
+
+Marlena and Merle from HomoFon did a talk on 40c3 about: [Building a POC from scratch](https://media.ccc.de/v/40c3-2643-building-a-poc-from-scratch)
